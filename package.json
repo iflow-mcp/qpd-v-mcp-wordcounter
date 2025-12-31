@@ -1,10 +1,10 @@
 {
-  "name": "mcp-wordcounter",
+  "name": "@iflow-mcp/qpd-v-mcp-wordcounter",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for analyzing text documents with word and character counting capabilities",
   "type": "module",
   "bin": {
-    "mcp-wordcounter": "./build/index.js"
+    "qpd-v-mcp-wordcounter": "./build/index.js"
   },
   "files": [
     "build"
